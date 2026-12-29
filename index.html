@@ -47,14 +47,24 @@
       background: #e7bd62;
       transform: translateY(-2px);
     }
+.hero-background {
+    background:
+        linear-gradient(90deg, rgba(7,23,47,.82), rgba(7,23,47,.55)),
+        url("/wfmi-global-hero-desktop.png");
+    background-position: center;
+    background-size: cover;
+}
 
+@media (max-width: 768px) {
     .hero-background {
-      background:
-        linear-gradient(90deg, rgba(7,23,47,.96), rgba(7,23,47,.76)),
-        url("https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&fit=crop&w=1800&q=85");
-      background-position: center;
-      background-size: cover;
+        background:
+            linear-gradient(90deg, rgba(7,23,47,.72), rgba(7,23,47,.45)),
+            url("/wfmi-global-hero-mobile.png");
+        background-position: center;
+        background-size: cover;
     }
+}
+    
   </style>
 </head>
 
